@@ -8,7 +8,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 # Tabla de contenido
 
-*Los 14 capítulos con sus secciones y sus laboratorios. Está en revisión: todavía puede cambiar.*
+*Los 14 capítulos con sus secciones y sus laboratorios.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/ciencias-del-comportamiento/temario.html.
 
