@@ -12,7 +12,7 @@ Este repositorio solo tiene el sitio generado. El curso está en preparación: l
 | 02 | Lo que pasa antes y después: señales, consecuencias y refuerzo |
 | 03 | El animal y el cerebro: lo que traemos de fábrica |
 | 04 | Atención y memoria: lo que no vemos y lo que olvidamos |
-| 05 | Decisiones y atajos: los sesgos que más pesan en la práctica |
+| 05 | Decisiones y sesgos: cinco familias para reconocer cuarenta y un atajos |
 | 06 | Emoción y motivación: lo que mueve y lo que frena |
 | 07 | Influencia social: hacemos lo que vemos hacer |
 | 08 | Cultura y grupos: lo que se da por obvio |

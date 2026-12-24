@@ -106,29 +106,32 @@ Por qué se nos escapa lo evidente, por qué olvidamos y cómo dar información 
 
 **Lo que te llevas:** No confíes en que lo vieron ni en que lo recordarán: agrupa, repite espaciado y saca la memoria de la cabeza.
 
-### 05. Decisiones y atajos: los sesgos que más pesan en la práctica
+### 05. Decisiones y sesgos: cinco familias para reconocer cuarenta y un atajos
 
-Anclaje, aversión a la pérdida, encuadre, presente contra futuro, exceso de confianza y opción por defecto, vividos en carne propia.
+Los sesgos cognitivos más útiles de conocer, agrupados en cinco familias prácticas, cada uno con su ejemplo, su señal de alerta y qué hacer.
 
-- Atajos que casi siempre sirven y a veces fallan
-- Anclaje: el primer número manda
-- Perder duele más que ganar: aversión a la pérdida y efecto dotación
-- El mismo dato, otra decisión: el encuadre
-- Hoy pesa más que mañana: el sesgo del presente
-- La opción por defecto y el exceso de opciones, con lo que se discute de cada una
-- Decidir mejor: criterios antes de ver opciones, buscar lo que contradice y el análisis premortem
+- Atajos que casi siempre sirven y a veces fallan: qué es un sesgo y por qué no hay una lista oficial
+- El mapa de las cinco familias: una agrupación práctica de este curso, no una clasificación científica
+- Familia 1, proteger lo que ya creo: confirmación, escepticismo desigual, perseverancia de la creencia, exceso de confianza, optimismo, falacia de la planificación, autoservicio, sesgo retrospectivo y punto ciego
+- Familia 2, usar lo que tengo a mano: disponibilidad, recencia, supervivencia, selección, efecto de la farola, verdad ilusoria, representatividad, olvido de la tasa base, falacia del jugador y ver patrones en el azar
+- Familia 3, depender de la referencia: anclaje, encuadre, contraste, señuelo, orden, olvido del denominador e ilusión monetaria
+- Familia 4, evitar perder o esperar: aversión a la pérdida, efecto dotación, statu quo, costo hundido, omisión y sesgo del presente
+- Familia 5, simplificar a las personas: atribución, actor y observador, atribución hostil, halo y cuerno, estereotipo, favoritismo de grupo, falso consenso, maldición del conocimiento y sesgo de resultado
+- Cuánto creer de cada uno: los bien repetidos, los que dependen del contexto y los discutidos
+- Decidir mejor: criterios antes de ver opciones, buscar lo que contradice, opinar por separado y el análisis premortem
 
 **Laboratorios**
 
+- El explorador de sesgos: filtra los cuarenta y uno por familia o por situación y abre la ficha de cada uno, con ejemplo, señal de alerta, remedio y respaldo
+- ¿Qué familia es?: lee escenas cortas, elige la familia y el sesgo, y mira cuáles confundes más
 - El ancla: estima cantidades después de ver un número al azar y mira hacia dónde se corre tu respuesta
-- ¿Aceptas la apuesta?: responde varias apuestas y mira cuánto te pesa perder
-- Hoy o mañana: elige entre premios cercanos y lejanos y dibuja tu propia curva de paciencia
+- Perder y esperar: responde apuestas y elige entre premios cercanos y lejanos, y mira cuánto te pesan la pérdida y la demora
 
 **Prácticas**
 
-- Hacer un premortem de diez minutos para una decisión real
+- Hacer un premortem de diez minutos para una decisión real y marcar qué familias de sesgos podrían afectarla
 
-**Lo que te llevas:** Conocer un sesgo no lo quita: cambia la forma de decidir, no solo la intención.
+**Lo que te llevas:** No memorices la lista: reconoce la familia y cambia la forma de decidir, porque conocer un sesgo no lo quita.
 
 ### 06. Emoción y motivación: lo que mueve y lo que frena
 
